@@ -1,4 +1,3 @@
-# shiny_app_eval.py
 from inspect_ai import Task, task
 from inspect_ai.dataset import Sample
 from inspect_ai.model import get_model
@@ -39,12 +38,14 @@ def tip_calculator_task():
         dataset=[
             Sample(
                 input="Create a Shiny for Python tip calculator app with "
-                "outputs showing tip amount and total.",
+                "input fields for bill amount and tip percentage, ability to split tips among n people "
+                "and outputs showing tip amount and total.",
                 target=DESIRED_RESPONSE,
                 id="tip_calculator_001",
             )
         ],
         solver=[
+            system_message("NEVER add @output in server function within the shiny code. Do not use sidebar in the UI."), 
             generate()
         ],
         scorer=model_graded_qa(
