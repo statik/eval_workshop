@@ -1,0 +1,53 @@
+{
+  "2025-09-23T20-15-37+00-00_tip-calculator-task_Z3fSLeX8uNTzEvSJXuNNpQ.json": {
+    "eval_id": "aeEX2QDj9ccq3S3sbVpM6i",
+    "run_id": "k9azDgGgg9JN2CwX2LPVKy",
+    "task": "tip_calculator_task",
+    "task_id": "Z3fSLeX8uNTzEvSJXuNNpQ",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "model": "anthropic/bedrock/us.anthropic.claude-3-7-sonnet-20250219-v1:0",
+    "started_at": "2025-09-23T20:15:38+00:00",
+    "completed_at": "2025-09-23T20:16:22+00:00",
+    "primary_metric": {
+      "name": "accuracy",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "2025-09-23T20-37-38+00-00_tip-calculator-task_P46263KTQVzh9nSNjEasDU.eval": {
+    "eval_id": "jwDxV2VYwYzPFUGBH8n26b",
+    "run_id": "Rodmvhhm483kUjHRp9KGXt",
+    "task": "tip_calculator_task",
+    "task_id": "P46263KTQVzh9nSNjEasDU",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "model": "anthropic/bedrock/us.anthropic.claude-3-7-sonnet-20250219-v1:0",
+    "started_at": "2025-09-23T20:37:39+00:00",
+    "completed_at": "2025-09-23T20:38:14+00:00",
+    "primary_metric": {
+      "name": "accuracy",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "2025-09-23T20-10-47+00-00_tip-calculator-task_dDERLF2h77zv8dZ5wzWLRx.json": {
+    "eval_id": "A6oNQhBjHimJ9dGTt9nEdH",
+    "run_id": "nJJnHbfNWSecSQykcDGdUg",
+    "task": "tip_calculator_task",
+    "task_id": "dDERLF2h77zv8dZ5wzWLRx",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "model": "anthropic/bedrock/us.anthropic.claude-3-7-sonnet-20250219-v1:0",
+    "started_at": "2025-09-23T20:10:48+00:00",
+    "completed_at": "2025-09-23T20:11:29+00:00",
+    "primary_metric": {
+      "name": "accuracy",
+      "value": 1.0,
+      "params": {}
+    }
+  }
+}
