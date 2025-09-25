@@ -1,0 +1,10 @@
+name: dist
+title:
+username: elliot.murphy
+account: elliot.murphy
+server: connect.posit.it
+hostUrl: https://connect.posit.it/__api__
+appId: 15575
+bundleId: 856780
+url: https://connect.posit.it/content/e2cc06ee-e0d7-4acf-9aa7-e1ff03d096b6/
+version: 1

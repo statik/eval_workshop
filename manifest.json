@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "locale": "en_US",
+  "platform": "4.5.1",
+  "metadata": {
+    "appmode": "static",
+    "primary_rmd": null,
+    "primary_html": "dist/index.html",
+    "content_category": null,
+    "has_parameters": false
+  },
+  "packages": null,
+  "files": {
+    "__pycache__/shiny_app_eval.cpython-310.pyc": {
+      "checksum": "1c277b94a43ef3e7d62d3a2e1b793c70"
+    },
+    "dist/assets/favicon.svg": {
+      "checksum": "771c68292cc767a48037cb6eb9fa4f52"
+    },
+    "dist/assets/index.css": {
+      "checksum": "40a63f11f84bbd70fd1e942832900719"
+    },
+    "dist/assets/index.js": {
+      "checksum": "8e774c25c55d8c3d6a1454949308ba82"
+    },
+    "dist/index.html": {
+      "checksum": "a5c9aaf59c63b665c59cf478f4530174"
+    },
+    "dist/logs/2025-09-23T20-10-47+00-00_tip-calculator-task_dDERLF2h77zv8dZ5wzWLRx.json": {
+      "checksum": "a5c6cefab8455ae18c9f96e7e190e605"
+    },
+    "dist/logs/2025-09-23T20-15-37+00-00_tip-calculator-task_Z3fSLeX8uNTzEvSJXuNNpQ.json": {
+      "checksum": "8c7351fdce1cdedb63c6ebe91855d845"
+    },
+    "dist/logs/2025-09-23T20-37-38+00-00_tip-calculator-task_P46263KTQVzh9nSNjEasDU.eval": {
+      "checksum": "cd85dd54182394dd3af30a15dbf888ee"
+    },
+    "dist/logs/listing.json": {
+      "checksum": "3f89a35fdadc856cc19ff22580c1d80a"
+    },
+    "dist/robots.txt": {
+      "checksum": "f71d20196d4caf35b6a670db8c70b03d"
+    },
+    "logs/2025-09-23T20-10-47+00-00_tip-calculator-task_dDERLF2h77zv8dZ5wzWLRx.json": {
+      "checksum": "a5c6cefab8455ae18c9f96e7e190e605"
+    },
+    "logs/2025-09-23T20-15-37+00-00_tip-calculator-task_Z3fSLeX8uNTzEvSJXuNNpQ.json": {
+      "checksum": "8c7351fdce1cdedb63c6ebe91855d845"
+    },
+    "logs/2025-09-23T20-37-38+00-00_tip-calculator-task_P46263KTQVzh9nSNjEasDU.eval": {
+      "checksum": "cd85dd54182394dd3af30a15dbf888ee"
+    },
+    "README.md": {
+      "checksum": "74c69e7a1ff0c8b426e36d000b05bcf5"
+    },
+    "shiny_app_eval.py": {
+      "checksum": "2489bbf8e132a20e67dcf1dc9092c90a"
+    }
+  },
+  "users": null
+}
